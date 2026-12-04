@@ -1,4 +1,3 @@
-Projeto de rede social retrô inspirado no MySpace clássico. Código sem construtor de sites com IA.
 
 ## Funcionalidades incluídas
 - Cadastro, login, logout e solicitação de recuperação de senha via Supabase Auth.
